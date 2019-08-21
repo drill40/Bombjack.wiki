@@ -3,6 +3,7 @@
 Remake par neOgame
 
 ***
+
 #  Règles du jeu
 
  Prendre les toutes les bombes pour finir le niveau.
@@ -10,7 +11,8 @@ Remake par neOgame
  Durant la powerball, chaque saut change la couleur de la powerball.
  
 ** A chaque couleur, correspond un bonus:**
-` Bleu   = 100  x Bonus Factor`
+
+ `Bleu   = 100  x Bonus Factor`
  `Rouge  = 200  x Bonus Factor`
  `Violet = 300  x Bonus Factor`
  `Vert   = 500  x Bonus Factor`
@@ -23,12 +25,18 @@ Remake par neOgame
  Prendre une bombe éteinte = **100** points x Bonus Factor
  
  Si à la fin du niveau, vous avez pris un certain nombre de bombes allumée, vous aurez droit à un bonus :
-` 20 bombes allumées = 10 000`
- `21 bombes allumées = 20 000`
- `22 bombes allumées = 30 000`
- `23 bombes allumées = 50 000`
+ 20 bombes allumées = 10 000
+ 21 bombes allumées = 20 000
+ 22 bombes allumées = 30 000
+ 23 bombes allumées = 50 000
+`gfd`
+
+`gfd
+gfd
+gfd`
 
 ***
+
 #  LES  BONUS
 
 ##   Le facteur multiplicateur
@@ -39,15 +47,17 @@ Remake par neOgame
  
 ##   Liste des bonus
   
- ** Bonus "P"** : Affiche la powerball
+  **Bonus "P"** : Affiche la powerball
   **Bonus "E"** : Donne une vie supplémentaire. Augmente le score de 1000 points
   **Bonus "B"** : Augmente le Bonus Factor de 1. Augmente le score de 1000 points
   **Bonus "S"** : Augmente le Bonus Factor de 1 et ajoute un crédit. Augmente le score de 1000 points
  
 ***
+
  # Bombjack
 
 ***
+
  ## Controles
 
  Flèche Gauche pour diriger le Bombjack à gauche
