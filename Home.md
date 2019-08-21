@@ -1,8 +1,7 @@
 # BOMBJACK Arcade Remake
 
-Remake par neOgame
-
-***
+Remake par:
+                  
 
 #  Règles du jeu
 
@@ -10,32 +9,23 @@ Remake par neOgame
  Prendre dix bombes allumées de suite fera apparaître la powerball.
  Durant la powerball, chaque saut change la couleur de la powerball.
  
-** A chaque couleur, correspond un bonus:**
-
- `Bleu   = 100  x Bonus Factor`
- `Rouge  = 200  x Bonus Factor`
- `Violet = 300  x Bonus Factor`
- `Vert   = 500  x Bonus Factor`
- `Cyan   = 800  x Bonus Factor`
- `Jaune  = 1200 x Bonus Factor`
- `Gris   = 2000 x Bonus Factor`
-
+**A chaque couleur, correspond un bonus:**
+* **Bleu**   = **100**  x Bonus Factor
+* **Rouge**  = **200**  x Bonus Factor
+* **Violet** = **300**  x Bonus Factor
+* **Vert**   = **500**  x Bonus Factor
+* **Cyan**   = **800**  x Bonus Factor
+* **Jaune**  = **1200** x Bonus Factor
+* **Gris**   = **2000** x Bonus Factor
 
  Prendre une bombe allumée = **200** points x Bonus Factor
  Prendre une bombe éteinte = **100** points x Bonus Factor
  
  Si à la fin du niveau, vous avez pris un certain nombre de bombes allumée, vous aurez droit à un bonus :
- 20 bombes allumées = 10 000
- 21 bombes allumées = 20 000
- 22 bombes allumées = 30 000
- 23 bombes allumées = 50 000
-`gfd`
-
-`gfd
-gfd
-gfd`
-
-***
+ * **20** bombes allumées = **10 000** points.
+ * **21** bombes allumées = **20 000** points.
+ * **22** bombes allumées = **30 000** points.
+ * **23** bombes allumées = **50 000** points.
 
 #  LES  BONUS
 
@@ -51,12 +41,9 @@ gfd`
   **Bonus "E"** : Donne une vie supplémentaire. Augmente le score de 1000 points
   **Bonus "B"** : Augmente le Bonus Factor de 1. Augmente le score de 1000 points
   **Bonus "S"** : Augmente le Bonus Factor de 1 et ajoute un crédit. Augmente le score de 1000 points
- 
-***
+
 
  # Bombjack
-
-***
 
  ## Controles
 
