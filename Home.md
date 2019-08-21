@@ -1,12 +1,12 @@
 # BOMBJACK Arcade Remake
 
-Remeake par neOgame
+Remake par neOgame
 
 ***
 #  Règles du jeu
 
  Prendre les toutes les bombes pour finir le niveau.
- Prendre dix bombes allumées de suite fera apparaitre la powerball.
+ Prendre dix bombes allumées de suite fera apparaître la powerball.
  Durant la powerball, chaque saut change la couleur de la powerball.
  
 ** A chaque couleur, correspond un bonus:**
@@ -22,14 +22,14 @@ Remeake par neOgame
  Prendre une bombe allumée = **200** points x Bonus Factor
  Prendre une bombe éteinte = **100** points x Bonus Factor
  
- Si à la fin du niveau, vous avez pris un certain nombre de bombes allumée, vous aurez droit à un bonnus :
+ Si à la fin du niveau, vous avez pris un certain nombre de bombes allumée, vous aurez droit à un bonus :
 ` 20 bombes allumées = 10 000`
  `21 bombes allumées = 20 000`
  `22 bombes allumées = 30 000`
  `23 bombes allumées = 50 000`
 
 ***
-#  LES  BONNUS
+#  LES  BONUS
 
 ##   Le facteur multiplicateur
   
@@ -48,14 +48,14 @@ Remeake par neOgame
  # Bombjack
 
 ***
- ## Control
+ ## Controles
 
  Flèche Gauche pour diriger le Bombjack à gauche
  Flèche Droite pour diriger le Bombjack à droite
  Espace pour faire sauter   le Bombjack ( et plusieurs fois espace pour faire voler bombjack)
  Flèche Haut plus Espace provoque un super saut du Bombjack
  
- A chaque vol de bombjack (appuyer plusieurs fois sur la touche espace losque Bombjack a sauté, permet de voler) le score augmente de 10 points.
+ A chaque vol de bombjack (appuyer plusieurs fois sur la touche espace lorsque Bombjack a sauté, permet de voler) le score augmente de 10 points.
  
  Mode Fullscreen disponible en appuyant sur la touche "F" dans le menu du jeu.
  
