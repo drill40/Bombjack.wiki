@@ -69,7 +69,7 @@ Bonus "S" : Augmente le Bonus Factor de 1 et ajoute un crédit. Augmente le scor
 !http://coder.free.fr/images/github/left.png(Left)!  dirige Bombjack à gauche
 !http://coder.free.fr/images/github/right.png(Right)!  dirige le Bombjack à droite
 !http://coder.free.fr/images/github/space.png(Space)!  fait sauter Bombjack ( et plusieurs fois espace pour faire voler bombjack)
-!http://coder.free.fr/images/github/up.png(Up)!!http://coder.free.fr/images/github/ad.png(Add)!!http://coder.free.fr/images/github/space.png(Space)!  provoque un super saut de Bombjack
+!http://coder.free.fr/images/github/up.png(Up)!!http://coder.free.fr/images/github/add.png(Add)!!http://coder.free.fr/images/github/space.png(Space)!  provoque un super saut de Bombjack
 
 A chaque vol de bombjack (appuyer plusieurs fois sur la touche espace lorsque Bombjack a sauté, permet de voler) le score augmente de *10 points*.
 
