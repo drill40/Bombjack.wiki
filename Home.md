@@ -1,8 +1,10 @@
 # BOMBJACK Arcade Remake
+=
 
 Remake par:
-
 ![](http://coder.free.fr/images/retrovision1-retail.png)
+-
+
 # Screenshots
 
 ![](http://coder.free.fr/images/bombjack1.jpeg)  
